@@ -1,4 +1,10 @@
 # MTZ-Studio
+
+## Discord Server
+
+[Join MTZ Studio](https://discord.gg/zeCuJRmwJK)
+
+
 MTZ Studio es una comunidad creativa enfocada en el desarrollo de proyectos originales relacionados con series animadas, cortometrajes, películas, videojuegos y contenido para YouTube. El servidor fue creado para reunir personas con imaginación, talento e interés en colaborar en producciones independientes, compartiendo ideas, diseños, guiones, música, programación, actuación de voz, animación y cualquier otro aspecto relacionado con la creación de contenido.
 
 El objetivo principal de MTZ Studio es ofrecer un espacio donde los creadores puedan desarrollar proyectos de manera seria pero también divertida, permitiendo que tanto principiantes como personas con experiencia tengan la oportunidad de participar y mejorar sus habilidades. Aquí se valoran la creatividad, el respeto y el trabajo en equipo, buscando que cada miembro pueda aportar algo único a la comunidad.
